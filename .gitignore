@@ -1,0 +1,9 @@
+# 用户自定义配置备份
+config.backup.ini
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
